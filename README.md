@@ -1,8 +1,51 @@
 # AI Study Guides
 
-This repository contains guides and templates for studying artificial intelligence concepts and improving software design skills. The structure is organized into different sections for task-setting guidelines, review criteria, and reusable templates for design documents and code reviews.
+このリポジトリは、プログラミング課題の設定、設計レビュー、コードレビューをAIに依頼する際の共通ガイドとテンプレートを管理するためのリポジトリです。
 
-## Structure
+目的は以下です。
 
-- **guides/**: Contains guides for task setting and code reviews.
-- **templates/**: Contains reusable templates for review requests and design documents.
+- 課題設定の品質を安定させる
+- 設計レビュー・コードレビューの観点を統一する
+- 学習課題ごとのレビュー結果のぶれを減らす
+- 学習用の成果物リポジトリから共通ルールを参照できるようにする
+
+## 想定する使い方
+
+このリポジトリは、各学習課題の成果物リポジトリとは分けて運用することを想定しています。
+
+例:
+
+- このリポジトリ: `ai-study-guides`
+- 成果物リポジトリ: `study-task-001-task-management-api`
+
+成果物リポジトリからは、以下のような方法でこのリポジトリを参照します。
+
+- Git submodule
+- README上の参照リンク
+- review-request.md での参照先指定
+
+## ディレクトリ構成
+
+- `guides/task-setting/`
+  - 課題設定時にAIへ渡すガイド
+- `guides/review/`
+  - 設計レビュー・コードレビュー時にAIへ渡すガイド
+- `templates/`
+  - 成果物側で使うテンプレート
+
+## 運用方針
+
+- ガイドは共通資産としてこのリポジトリに集約する
+- 課題ごとの成果物には、原則としてガイド本体をコピーしない
+- 成果物リポジトリから参照して利用する
+- ガイドを更新した場合は、必要に応じて成果物側で参照バージョンを固定する
+
+## 今後追加してよいもの
+
+必要に応じて、以下のようなファイルを追加できます。
+
+- 難易度別課題テンプレート
+- レビュー出力サンプル
+- 依頼文サンプル
+- 設計観点チェックリスト
+- API設計テンプレート
